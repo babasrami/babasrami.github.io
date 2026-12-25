@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rami Babas — Computational Biologist &amp; ML Researcher</title>
+    <meta
+      name="description"
+      content="Rami Babas: computational oncology, survival modelling, multi-omics and reproducible NGS pipelines."
+    />
+    <meta name="author" content="Rami Babas" />
+    <meta property="og:title" content="Rami Babas — Computational Biologist" />
+    <meta
+      property="og:description"
+      content="Survival modelling, multi-omics and NGS pipelines. First-author in Cancers (2026)."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="./favicon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap"
+    />
+    <link rel="stylesheet" href="./styles.css?v=3" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body>
+    <main class="page">
+      <div class="ambient-field" aria-hidden="true"></div>
+
+      <header class="site-header">
+        <div class="header-inner">
+          <a href="#top" class="brand">Rami Babas</a>
+          <nav aria-label="Main navigation" class="main-nav">
+            <a href="#publication">Publication</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+          </nav>
+          <a href="mailto:babas.rami@gmail.com" class="editorial-button header-cta">Get in touch</a>
+        </div>
+        <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+      </header>
+
+      <section id="top" class="hero-section">
+        <div class="hero-grid">
+          <div class="reveal hero-copy">
+            <p class="eyebrow">Computational biology · Machine learning</p>
+            <h1 class="hero-title">
+              <span class="hero-word-mask"><span class="hero-word" style="--word-delay: 0s">Rami</span></span>
+              <span class="hero-word-mask"><span class="hero-word" style="--word-delay: 0.15s">Babas</span></span>
+            </h1>
+            <p class="hero-subtitle">Biology, understood through data.</p>
+            <a href="#publication" class="hero-explore">
+              Explore my research
+              <span aria-hidden="true" class="hero-arrow">↓</span>
+            </a>
+          </div>
+
+          <div class="helix-wrapper">
+            <div class="helix-halo" aria-hidden="true"></div>
+            <div
+              id="dna-sculpture"
+              role="img"
+              aria-label="Interactive 3D DNA sculpture"
+              data-testid="dna-sculpture"
+              class="helix-stage"
+            >
+              <div id="dna-fallback" class="helix-fallback">DNA</div>
+            </div>
+            <div id="dna-controls" class="helix-controls" hidden>
+              <span>DNA study · Drag to rotate</span>
+              <button type="button" id="dna-toggle" class="helix-toggle">Pause motion</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="intro-grid">
+          <div class="reveal intro-card tilt-surface" data-tilt="7">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <p class="eyebrow depth-1">Research &amp; practice</p>
+            <h2 class="intro-card-title depth-2">Complex biology.<br />Clearer insights.</h2>
+            <p class="intro-card-text depth-1">
+              Survival modelling, multi-omics integration and reproducible NGS pipelines.
+            </p>
+            <a href="#publication" class="editorial-button intro-card-btn depth-2">Read my paper →</a>
+          </div>
+
+          <div class="reveal intro-bio">
+            <p class="eyebrow">A little about me</p>
+            <p class="intro-lead">
+              Computational biologist decoding cancer survival through machine learning.
+            </p>
+            <p class="intro-summary">
+              Computational biologist and biotechnology engineer specialising in survival modelling,
+              multi-omics integration and reproducible NGS pipelines — bridging wet-lab molecular
+              biology with FAIR, publication-ready computation.
+            </p>
+            <div class="intro-links">
+              <a href="https://github.com/babasrami" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a href="https://orcid.org/0009-0006-5466-2482" target="_blank" rel="noopener noreferrer">ORCID ↗</a>
+            </div>
+            <p class="eyebrow intro-availability">Available for collaborations · EU <svg class="eu-flag" viewBox="0 0 81 54" aria-hidden="true"><rect width="81" height="54" fill="#003399" /><g fill="#FFCC00"><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(40.50,9.00)" /><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(49.50,11.41)" /><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(56.09,18.00)" /><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(58.50,27.00)" /><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(56.09,36.00)" /><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(49.50,42.59)" /><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(40.50,45.00)" /><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(31.50,42.59)" /><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(24.91,36.00)" /><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(22.50,27.00)" /><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(24.91,18.00)" /><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(31.50,11.41)" /></g></svg></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTINUOUS LEFTWARD MARQUEE -->
+      <div class="marquee" aria-label="Research topics">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>Survival Analysis</span><i aria-hidden="true">◆</i>
+            <span>Cancer Genomics</span><i aria-hidden="true">◆</i>
+            <span>scRNA-seq</span><i aria-hidden="true">◆</i>
+            <span>Random Survival Forest</span><i aria-hidden="true">◆</i>
+            <span>TCGA</span><i aria-hidden="true">◆</i>
+            <span>METABRIC</span><i aria-hidden="true">◆</i>
+            <span>Variant Calling</span><i aria-hidden="true">◆</i>
+            <span>Digital Twin</span><i aria-hidden="true">◆</i>
+            <span>Deep Learning</span><i aria-hidden="true">◆</i>
+            <span>Multi-omics</span><i aria-hidden="true">◆</i>
+            <span>Precision Medicine</span><i aria-hidden="true">◆</i>
+            <span>ECM Proteases</span><i aria-hidden="true">◆</i>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>Survival Analysis</span><i>◆</i>
+            <span>Cancer Genomics</span><i>◆</i>
+            <span>scRNA-seq</span><i>◆</i>
+            <span>Random Survival Forest</span><i>◆</i>
+            <span>TCGA</span><i>◆</i>
+            <span>METABRIC</span><i>◆</i>
+            <span>Variant Calling</span><i>◆</i>
+            <span>Digital Twin</span><i>◆</i>
+            <span>Deep Learning</span><i>◆</i>
+            <span>Multi-omics</span><i>◆</i>
+            <span>Precision Medicine</span><i>◆</i>
+            <span>ECM Proteases</span><i>◆</i>
+          </div>
+        </div>
+      </div>
+
+      <div class="content-container">
+        <!-- PUBLICATION -->
+        <section id="publication" class="section section-padded">
+          <div class="section-label"><span>01</span>Publication</div>
+          <div class="reveal publication-card tilt-surface" data-tilt="3.5">
+            <div class="tilt-glare" aria-hidden="true"></div>
+            <div class="publication-meta depth-1">
+              Published · 7 May 2026 · Cancers (MDPI) · Vol. 18, Issue 10, 1497
+            </div>
+            <h2 class="publication-title depth-2">
+              Integrative Survival Prediction in Breast Cancer Using ECM Protease Transcript
+              Signatures and Clinical Variables: <em>A Machine Learning Approach.</em>
+            </h2>
+            <p class="publication-authors depth-1">
+              <span class="author-primary">Babas R.</span>, Vynios D.H.*, Kompothrekas A.,
+              Boutsinas B., Karamanos N.* — University of Patras
+            </p>
+            <div class="metrics-grid depth-1">
+              <div class="reveal metric-cell tilt-surface" data-tilt="8" style="--reveal-delay: 0s">
+                <div class="tilt-glare" aria-hidden="true"></div>
+                <div class="metric-value depth-2">0.797</div>
+                <div class="metric-label depth-1">Internal C-index</div>
+                <div class="metric-sub">RSF, integrated</div>
+              </div>
+              <div class="reveal metric-cell tilt-surface" data-tilt="8" style="--reveal-delay: 0.08s">
+                <div class="tilt-glare" aria-hidden="true"></div>
+                <div class="metric-value depth-2">942</div>
+                <div class="metric-label depth-1">TCGA-BRCA</div>
+                <div class="metric-sub">patients</div>
+              </div>
+              <div class="reveal metric-cell tilt-surface" data-tilt="8" style="--reveal-delay: 0.16s">
+                <div class="tilt-glare" aria-hidden="true"></div>
+                <div class="metric-value depth-2">1,979</div>
+                <div class="metric-label depth-1">METABRIC</div>
+                <div class="metric-sub">external validation</div>
+              </div>
+              <div class="reveal metric-cell tilt-surface" data-tilt="8" style="--reveal-delay: 0.24s">
+                <div class="tilt-glare" aria-hidden="true"></div>
+                <div class="metric-value depth-2">44</div>
+                <div class="metric-label depth-1">ECM proteases</div>
+                <div class="metric-sub">MMP · ADAM · ADAMTS</div>
+              </div>
+            </div>
+            <div class="publication-actions depth-2">
+              <a
+                href="https://doi.org/10.3390/cancers18101497"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="editorial-button"
+              >
+                Read on MDPI ↗
+              </a>
+              <a
+                href="https://www.mdpi.com/2072-6694/18/10/1497/pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="editorial-button editorial-button-outline"
+              >
+                Download PDF ↓
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section">
+          <div class="section-label"><span>02</span>Selected Projects</div>
+          <div class="projects-grid">
+            <div class="reveal" style="--reveal-delay: 0s">
+              <a
+                href="https://github.com/babasrami/ECM-Protease-Breast-Cancer-Survival-Model"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-card tilt-surface"
+                data-tilt="9"
+              >
+                <div class="tilt-glare" aria-hidden="true"></div>
+                <div class="project-card-top depth-1">
+                  <span class="project-tag">Publication</span>
+                  <span class="project-arrow">↗</span>
+                </div>
+                <h3 class="project-title depth-2">ECM Protease Survival Models</h3>
+                <p class="project-desc depth-1">
+                  Random Survival Forest reaching a held-out C-index of 0.797 on TCGA-BRCA,
+                  externally tested on METABRIC. Cox, CoxNet, RSF and Gradient Boosting Survival
+                  benchmarked.
+                </p>
+                <div class="project-stack depth-1">scikit-survival · Python</div>
+              </a>
+            </div>
+
+            <div class="reveal" style="--reveal-delay: 0.1s">
+              <a
+                href="https://github.com/babasrami/Single-Cell-RNA-seq-Analysis-Pipeline"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-card tilt-surface"
+                data-tilt="9"
+              >
+                <div class="tilt-glare" aria-hidden="true"></div>
+                <div class="project-card-top depth-1">
+                  <span class="project-tag">Bioinformatics</span>
+                  <span class="project-arrow">↗</span>
+                </div>
+                <h3 class="project-title depth-2">scRNA-seq Pipeline</h3>
+                <p class="project-desc depth-1">
+                  Single-cell workflow on GSE147821 — QC, dimensionality reduction, graph
+                  clustering and pseudotime inference with Scanpy.
+                </p>
+                <div class="project-stack depth-1">Python · Scanpy</div>
+              </a>
+            </div>
+
+            <div class="reveal" style="--reveal-delay: 0.2s">
+              <a
+                href="https://github.com/babasrami/RNA-A-to-I-editing-statistical-analysis"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-card tilt-surface"
+                data-tilt="9"
+              >
+                <div class="tilt-glare" aria-hidden="true"></div>
+                <div class="project-card-top depth-1">
+                  <span class="project-tag">Bioinformatics</span>
+                  <span class="project-arrow">↗</span>
+                </div>
+                <h3 class="project-title depth-2">RNA A-to-I Editing</h3>
+                <p class="project-desc depth-1">
+                  Genome-wide quantification of A-to-I editing in Drosophila Mettl3 mutants with
+                  gene-level statistics and visualisation.
+                </p>
+                <div class="project-stack depth-1">Python · R</div>
+              </a>
+            </div>
+
+            <div class="reveal" style="--reveal-delay: 0s">
+              <a
+                href="https://github.com/babasrami/Germline-Variant-Calling-Pipeline"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-card tilt-surface"
+                data-tilt="9"
+              >
+                <div class="tilt-glare" aria-hidden="true"></div>
+                <div class="project-card-top depth-1">
+                  <span class="project-tag">Bioinformatics</span>
+                  <span class="project-arrow">↗</span>
+                </div>
+                <h3 class="project-title depth-2">Germline Variant Calling</h3>
+                <p class="project-desc depth-1">
+                  FreeBayes on GRCh38 with multi-tool consensus calling and structured VCF outputs
+                  for cohort-scale analysis.
+                </p>
+                <div class="project-stack depth-1">FreeBayes · GRCh38</div>
+              </a>
+            </div>
+
+            <div class="reveal" style="--reveal-delay: 0.1s">
+              <a
+                href="https://github.com/babasrami/High-Precision-Crop-Diagnostic-System-Using-Deep-Learning"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-card tilt-surface"
+                data-tilt="9"
+              >
+                <div class="tilt-glare" aria-hidden="true"></div>
+                <div class="project-card-top depth-1">
+                  <span class="project-tag">Deep Learning</span>
+                  <span class="project-arrow">↗</span>
+                </div>
+                <h3 class="project-title depth-2">CNN Crop Diagnostics</h3>
+                <p class="project-desc depth-1">
+                  ResNet-50 transfer-learning classifier for multi-class crop disease, 87.44%
+                  accuracy with k-fold cross-validation.
+                </p>
+                <div class="project-stack depth-1">TensorFlow · Keras</div>
+              </a>
+            </div>
+
+            <div class="reveal" style="--reveal-delay: 0.2s">
+              <a
+                href="https://github.com/babasrami"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-card tilt-surface"
+                data-tilt="9"
+              >
+                <div class="tilt-glare" aria-hidden="true"></div>
+                <div class="project-card-top depth-1">
+                  <span class="project-tag">Process Control</span>
+                  <span class="project-arrow">↗</span>
+                </div>
+                <h3 class="project-title depth-2">Cybernetic Digital Twin</h3>
+                <p class="project-desc depth-1">
+                  gPROMS refinery simulation integrating cybernetic control, generating large
+                  synthetic sensor time-series for digital-twin validation.
+                </p>
+                <div class="project-stack depth-1">gPROMS · STU Bratislava</div>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section id="experience" class="section section-padded">
+          <div class="section-label"><span>03</span>Experience</div>
+          <ol class="experience-list">
+            <li class="reveal experience-item" style="--reveal-delay: 0s">
+              <div class="experience-date">2025 — 2026<br />Patras, GR</div>
+              <div>
+                <h3 class="experience-title">Integrative Survival Prediction in Breast Cancer</h3>
+                <div class="experience-org">MSc Thesis · University of Patras / NCSR Demokritos</div>
+                <ul class="experience-points">
+                  <li>End-to-end survival pipeline integrating ECM protease signatures with TCGA-BRCA clinical covariates</li>
+                  <li>Univariate Cox screening and subtype-stratified analysis across four molecular subtypes</li>
+                  <li>Locked RSF model externally validated on METABRIC (log-rank p &lt; 0.0001)</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="reveal experience-item" style="--reveal-delay: 0.05s">
+              <div class="experience-date">07 — 10 / 2025<br />Bratislava, SK</div>
+              <div>
+                <h3 class="experience-title">Cybernetics &amp; Digital Twin Research</h3>
+                <div class="experience-org">Slovak University of Technology</div>
+                <ul class="experience-points">
+                  <li>gPROMS refinery simulation with cybernetic control strategies</li>
+                  <li>Large-scale synthetic physicochemical sensor datasets for control-algorithm validation</li>
+                  <li>Teaching Assistant — Spreadsheet &amp; Database, Erasmus+ Summer School</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="reveal experience-item" style="--reveal-delay: 0.1s">
+              <div class="experience-date">2025<br />Patras, GR</div>
+              <div>
+                <h3 class="experience-title">NGS Analysis &amp; Pipeline Development</h3>
+                <div class="experience-org">University of Patras</div>
+                <ul class="experience-points">
+                  <li>A-to-I RNA editing pipeline</li>
+                  <li>Germline variant calling with FreeBayes</li>
+                  <li>Reproducible scRNA-seq workflow</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="reveal experience-item" style="--reveal-delay: 0.15s">
+              <div class="experience-date">01 — 07 / 2023<br />Algeria</div>
+              <div>
+                <h3 class="experience-title">Crop Disease Diagnosis with CNNs</h3>
+                <div class="experience-org">MSc Thesis · National Superior School of Biotechnology</div>
+                <ul class="experience-points">
+                  <li>TensorFlow/Keras CNN, 87% test accuracy</li>
+                  <li>Transfer learning, augmentation, k-fold CV</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="reveal experience-item" style="--reveal-delay: 0.2s">
+              <div class="experience-date">2021 — 2023<br />Algeria</div>
+              <div>
+                <h3 class="experience-title">Lab &amp; Industry Internships</h3>
+                <div class="experience-org">CRBt · SNC Officinal Boufama · Abdallah Chaoui Polyclinic</div>
+                <ul class="experience-points">
+                  <li>Cell culture, microscopy, microfluidic fabrication</li>
+                  <li>Pharmaceutical packaging QA</li>
+                  <li>Clinical diagnostic laboratory testing</li>
+                </ul>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <!-- EDUCATION -->
+        <section id="education" class="section">
+          <div class="section-label"><span>04</span>Education</div>
+          <div class="education-list">
+            <div class="reveal education-item" style="--reveal-delay: 0s">
+              <span class="education-years">2024 — 2026</span>
+              <span class="education-degree">MSc Applied Biochemistry (J-MSc)</span>
+              <div class="education-inst-wrap">
+                <div class="education-logo-frame is-round">
+                  <img
+                    src="./assets/logo-patras.png"
+                    alt="University of Patras logo"
+                    class="education-logo"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <span class="education-inst">University of Patras / NCSR Demokritos</span>
+              </div>
+            </div>
+
+            <div class="reveal education-item" style="--reveal-delay: 0.06s">
+              <span class="education-years">2023 — 2024</span>
+              <span class="education-degree">MSc Food Quality &amp; Chemistry of Natural Products</span>
+              <div class="education-inst-wrap">
+                <div class="education-logo-frame is-blend">
+                  <img
+                    src="./assets/logo-ciheam.png"
+                    alt="CIHEAM logo"
+                    class="education-logo"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <span class="education-inst">CIHEAM — MAI Chania</span>
+              </div>
+            </div>
+
+            <div class="reveal education-item" style="--reveal-delay: 0.12s">
+              <span class="education-years">2021 — 2023</span>
+              <span class="education-degree">MSc Health Biotechnology</span>
+              <div class="education-inst-wrap">
+                <div class="education-logo-frame is-wide is-blend">
+                  <img
+                    src="./assets/logo-ensb.png"
+                    alt="ENSB logo"
+                    class="education-logo"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <span class="education-inst">National Superior School of Biotechnology</span>
+              </div>
+            </div>
+
+            <div class="reveal education-item" style="--reveal-delay: 0.18s">
+              <span class="education-years">2018 — 2023</span>
+              <span class="education-degree">Biotechnology Engineering Diploma</span>
+              <div class="education-inst-wrap">
+                <div class="education-logo-frame is-wide is-blend">
+                  <img
+                    src="./assets/logo-ensb.png"
+                    alt="ENSB logo"
+                    class="education-logo"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <span class="education-inst">National Superior School of Biotechnology</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="section section-padded">
+          <div class="section-label"><span>05</span>Toolkit</div>
+          <div class="skills-grid">
+            <div class="reveal skill-card tilt-surface" data-tilt="7" style="--reveal-delay: 0s">
+              <div class="tilt-glare" aria-hidden="true"></div>
+              <h3 class="skill-heading depth-1">Bioinformatics</h3>
+              <div class="skill-list depth-1">
+                <span>scRNA-seq</span><span>RNA editing</span><span>Variant calling</span><span>Scanpy</span><span>BLAST</span><span>Clustal Omega</span><span>Galaxy</span>
+              </div>
+            </div>
+            <div class="reveal skill-card tilt-surface" data-tilt="7" style="--reveal-delay: 0.08s">
+              <div class="tilt-glare" aria-hidden="true"></div>
+              <h3 class="skill-heading depth-1">ML &amp; Statistics</h3>
+              <div class="skill-list depth-1">
+                <span>scikit-survival</span><span>scikit-learn</span><span>PyTorch</span><span>TensorFlow/Keras</span><span>Cox regression</span><span>Kaplan–Meier</span><span>Multi-omics</span>
+              </div>
+            </div>
+            <div class="reveal skill-card tilt-surface" data-tilt="7" style="--reveal-delay: 0.16s">
+              <div class="tilt-glare" aria-hidden="true"></div>
+              <h3 class="skill-heading depth-1">Programming</h3>
+              <div class="skill-list depth-1">
+                <span>Python</span><span>MATLAB</span><span>C++</span><span>SQL</span><span>pandas</span><span>NumPy</span><span>SciPy</span>
+              </div>
+            </div>
+            <div class="reveal skill-card tilt-surface" data-tilt="7" style="--reveal-delay: 0s">
+              <div class="tilt-glare" aria-hidden="true"></div>
+              <h3 class="skill-heading depth-1">Simulation</h3>
+              <div class="skill-list depth-1">
+                <span>gPROMS</span><span>ANSYS</span><span>Mathematica</span><span>Gaussian</span><span>ChemDraw</span>
+              </div>
+            </div>
+            <div class="reveal skill-card tilt-surface" data-tilt="7" style="--reveal-delay: 0.08s">
+              <div class="tilt-glare" aria-hidden="true"></div>
+              <h3 class="skill-heading depth-1">Wet Lab</h3>
+              <div class="skill-list depth-1">
+                <span>PCR</span><span>DNA/RNA extraction</span><span>Electrophoresis</span><span>Protein purification</span><span>Cell culture</span><span>Microfluidics</span>
+              </div>
+            </div>
+            <div class="reveal skill-card tilt-surface" data-tilt="7" style="--reveal-delay: 0.16s">
+              <div class="tilt-glare" aria-hidden="true"></div>
+              <h3 class="skill-heading depth-1">Cloud &amp; Tools</h3>
+              <div class="skill-list depth-1">
+                <span>AWS</span><span>Azure</span><span>Git</span><span>Colab</span><span>OpenCV</span><span>ImageJ/Fiji</span><span>BioRender</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="credentials-grid">
+            <div class="reveal">
+              <h3 class="credentials-heading">Certifications</h3>
+              <div class="cert-row">
+                <span class="cert-year">2025</span>
+                <span class="cert-name">gPROMS Foundational Skills</span>
+                <span class="cert-org">Siemens</span>
+              </div>
+              <div class="cert-row">
+                <span class="cert-year">2024</span>
+                <span class="cert-name">Machine Learning Professional Certificate</span>
+                <span class="cert-org">IBM</span>
+              </div>
+              <div class="cert-row">
+                <span class="cert-year">2023</span>
+                <span class="cert-name">Decision Making with Data · Statistical Thinking · Quality Methods · EDA</span>
+                <span class="cert-org">SAS</span>
+              </div>
+            </div>
+
+            <div class="reveal" style="--reveal-delay: 0.1s">
+              <h3 class="credentials-heading">Languages</h3>
+              <div class="lang-row"><span>Arabic</span><span class="lang-level">Native</span></div>
+              <div class="lang-row"><span>English</span><span class="lang-level">Advanced</span></div>
+              <div class="lang-row"><span>French</span><span class="lang-level">Advanced</span></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="section contact-section">
+          <div class="section-label"><span>06</span>Contact</div>
+          <div class="reveal">
+            <h2 class="contact-title">Let's model <em>something</em> together.</h2>
+            <a href="mailto:babas.rami@gmail.com" class="editorial-button contact-email">
+              babas.rami@gmail.com
+            </a>
+            <div class="contact-links">
+              <a href="https://github.com/babasrami" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a href="https://orcid.org/0009-0006-5466-2482" target="_blank" rel="noopener noreferrer">ORCID ↗</a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <footer class="site-footer">
+        © 2026 Rami Babas · EU <svg class="eu-flag" viewBox="0 0 81 54" aria-hidden="true"><rect width="81" height="54" fill="#003399" /><g fill="#FFCC00"><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(40.50,9.00)" /><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(49.50,11.41)" /><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(56.09,18.00)" /><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(58.50,27.00)" /><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(56.09,36.00)" /><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(49.50,42.59)" /><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(40.50,45.00)" /><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(31.50,42.59)" /><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(24.91,36.00)" /><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(22.50,27.00)" /><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(24.91,18.00)" /><polygon points="0,-3 0.67,-0.93 2.85,-0.93 1.09,0.35 1.76,2.43 0,1.15 -1.76,2.43 -1.09,0.35 -2.85,-0.93 -0.67,-0.93" transform="translate(31.50,11.41)" /></g></svg>
+      </footer>
+    </main>
+
+    <script src="./script.js?v=3" defer></script>
+  </body>
+</html>
